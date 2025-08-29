@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body { height: 100%; }
+
+/* Disable text selection and zoom in kiosk via class */
+.kiosk html, .kiosk body { user-select: none; touch-action: pan-y; }
