@@ -1,0 +1,21 @@
+{
+  "name": "popvault",
+  "version": "1.0.0",
+  "description": "iPad-first 3D catalogue PWA with kiosk mode",
+  "private": true,
+  "workspaces": [
+    "apps/web"
+  ],
+  "scripts": {
+    "dev": "yarn workspace web dev",
+    "build": "yarn workspace web build",
+    "start": "yarn workspace web start",
+    "typecheck": "yarn workspace web typecheck",
+    "test:e2e": "yarn workspace web test:e2e",
+    "postinstall": "yarn workspace web postinstall"
+  },
+  "packageManager": "yarn@4.0.2",
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
