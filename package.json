@@ -1,0 +1,18 @@
+{
+  "name": "popvault",
+  "private": true,
+  "workspaces": ["apps/web"],
+  "scripts": {
+    "dev": "bash -lc 'cd apps/web && next dev -p 3000'",
+    "build": "bash -lc 'cd apps/web && next build && node scripts/build-sw.js'",
+    "start": "bash -lc 'cd apps/web && next start -p 3000'",
+    "typecheck": "bash -lc 'cd apps/web && tsc --noEmit'",
+    "test:e2e": "playwright test",
+    "postinstall": "sh -c \"playwright install --with-deps || true\""
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.2",
+    "prettier": "^3.3.3"
+  },
+  "packageManager": "yarn@4.3.1"
+}
